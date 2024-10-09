@@ -1,3 +1,3 @@
 Welcome to the Tempad wiki!
 
-This is a short guide to understanding how the config options work
+Please use the [new Tempad Wiki](https://tempad.wiki)
